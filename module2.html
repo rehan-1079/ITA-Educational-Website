@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Module 2 - Basic Computer Skills</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 2 — Basic Computer Skills</h1>
+
+        <p>
+            Keyboard handling, typing practice,
+            saving files, and basic computer operations
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <!-- TOPIC 1 -->
+
+        <div class="lesson-card">
+
+            <h2>Keyboard and Mouse Basics</h2>
+
+            <p>
+                A keyboard is used to type letters,
+                numbers, and commands into a computer.
+            </p>
+
+            <p>
+                A mouse helps users click, drag,
+                and interact with objects on the screen.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 2 -->
+
+        <div class="lesson-card">
+
+            <h2>Typing Practice</h2>
+
+            <p>
+                Typing practice improves speed,
+                accuracy, and computer efficiency.
+            </p>
+
+            <ul>
+
+                <li>Use both hands while typing</li>
+
+                <li>Keep fingers on home row keys</li>
+
+                <li>Practice regularly</li>
+
+            </ul>
+
+        </div>
+
+        <!-- TOPIC 3 -->
+
+        <div class="lesson-card">
+
+            <h2>Opening and Saving Files</h2>
+
+            <p>
+                Files store information on a computer.
+            </p>
+
+            <p>
+                Students learn how to create,
+                open, edit, and save files properly.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 4 -->
+
+        <div class="lesson-card">
+
+            <h2>Digital File</h2>
+
+            <p>
+                Understanding how folders help keep files secure,
+                organized, and easy to access.
+            </p>
+
+        </div>
+
+        <!-- ACTIVITY -->
+
+        <div class="activity-card">
+
+            <h2>Typing Practice Activity</h2>
+
+            <p>
+                Type the sentence below in the text area.
+            </p>
+
+            <div class="typing-box">
+
+                <h3 id="typing-text">
+                    Computers help students learn modern technology.
+                </h3>
+
+                <textarea
+                id="typingInput"
+                placeholder="Start typing here..."></textarea>
+
+                <button onclick="checkTyping()">
+                    Check Typing
+                </button>
+
+                <h2 id="typingResult"></h2>
+
+            </div>
+
+        </div>
+
+        <!-- OUTCOME -->
+
+        <div class="outcome-card">
+
+            <h2>Learning Outcome</h2>
+
+            <p>
+                Students learn essential computer handling
+                and file management skills.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. Which device is used for typing?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Keyboard
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Monitor
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Printer
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. Why are folders used?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                To organize files
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                To play games
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                To shut down computer
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

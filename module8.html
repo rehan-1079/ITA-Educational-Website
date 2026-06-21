@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 8 - Introduction to HTML</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 8 — Introduction to HTML</h1>
+
+        <p>
+            Structure of webpages
+            using HTML tags and elements
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <div class="lesson-card">
+
+            <h2>What is HTML?</h2>
+
+            <p>
+                HTML stands for HyperText Markup Language.
+                It is used to create webpages.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>Basic HTML Structure</h2>
+
+            <p>
+                HTML pages contain headings,
+                paragraphs, images, and links.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>HTML Tags</h2>
+
+            <p>
+                Tags tell the browser how content
+                should appear on the webpage.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- HTML PLAYGROUND -->
+
+    <section class="html-playground">
+
+        <h1>HTML Practice Playground</h1>
+
+        <p>
+            Type HTML code and preview it live.
+        </p>
+
+        <div class="playground-container">
+
+            <!-- TEXTAREA -->
+
+            <textarea
+            id="htmlCode">
+
+<h1>Hello Students</h1>
+
+<p>Welcome to HTML Learning!</p>
+
+            </textarea>
+
+            <!-- BUTTON -->
+
+            <button onclick="runHTML()">
+
+                Run Code
+
+            </button>
+
+            <!-- OUTPUT -->
+
+            <iframe id="htmlOutput"></iframe>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What does HTML stand for?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                HyperText Markup Language
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                HighText Machine Language
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Hyper Transfer Language
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. Which tag creates a heading?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                h1
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                p
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                img
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+    <script>
+
+        function runHTML(){
+
+            const code =
+            document.getElementById(
+            "htmlCode"
+            ).value;
+
+            document.getElementById(
+            "htmlOutput"
+            ).srcdoc = code;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

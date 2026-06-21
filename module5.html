@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 5 - Coding Fun Activities</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 5 — Coding Fun Activities</h1>
+
+        <p>
+            Improve logical thinking,
+            pattern recognition, and problem solving
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <!-- TOPIC 1 -->
+
+        <div class="lesson-card">
+
+            <h2>Problem Solving</h2>
+
+            <p>
+                Problem solving helps students
+                think logically and find solutions
+                step by step.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 2 -->
+
+        <div class="lesson-card">
+
+            <h2>Pattern Recognition</h2>
+
+            <p>
+                Patterns help programmers understand
+                repeated actions and coding structures.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 3 -->
+
+        <div class="lesson-card">
+
+            <h2>Logical Thinking</h2>
+
+            <p>
+                Logical thinking improves coding skills
+                and helps students make better decisions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- LOGIC GAME -->
+
+    <section class="logic-game">
+
+        <h1>Logic Puzzle Challenge</h1>
+
+        <p>
+            Find the next number in the pattern.
+        </p>
+
+        <div class="logic-box">
+
+            <h2>
+                2, 4, 6, 8, ?
+            </h2>
+
+            <input
+            type="number"
+            id="logicAnswer"
+            placeholder="Enter your answer">
+
+            <button onclick="checkLogicAnswer()">
+
+                Submit Answer
+
+            </button>
+
+            <h2 id="logicResult"></h2>
+
+        </div>
+
+    </section>
+
+    <!-- MEMORY GAME -->
+
+    <section class="memory-game">
+
+        <h1>Memory Coding Game</h1>
+
+        <p>
+            Remember the sequence carefully.
+        </p>
+
+        <div class="memory-box">
+
+            <h2 id="memorySequence">
+
+                HTML → CSS → JavaScript
+
+            </h2>
+
+            <button onclick="hideSequence()">
+
+                Hide Sequence
+
+            </button>
+
+            <input
+            type="text"
+            id="memoryInput"
+            placeholder="Type the sequence">
+
+            <button onclick="checkMemory()">
+
+                Check Memory
+
+            </button>
+
+            <h2 id="memoryResult"></h2>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What improves coding skills?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Logical Thinking
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Sleeping
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Ignoring Problems
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. What is pattern recognition?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Identifying repeated structures
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Playing Football
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Watching Movies
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

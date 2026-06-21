@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 4 - Introduction to Coding</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 4 — Introduction to Coding</h1>
+
+        <p>
+            Programming basics,
+            algorithms, and logical thinking
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <!-- TOPIC 1 -->
+
+        <div class="lesson-card">
+
+            <h2>What is Coding?</h2>
+
+            <p>
+                Coding means giving instructions
+                to a computer to perform tasks.
+            </p>
+
+            <p>
+                Programmers write code using
+                programming languages.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 2 -->
+
+        <div class="lesson-card">
+
+            <h2>Why Programming is Important</h2>
+
+            <ul>
+
+                <li>Build Websites</li>
+
+                <li>Create Games</li>
+
+                <li>Develop Apps</li>
+
+                <li>Solve Problems</li>
+
+            </ul>
+
+        </div>
+
+        <!-- TOPIC 3 -->
+
+        <div class="lesson-card">
+
+            <h2>Algorithms in Daily Life</h2>
+
+            <p>
+                An algorithm is a step-by-step
+                procedure to solve a problem.
+            </p>
+
+            <p>
+                Example:
+                Making tea follows a sequence of steps.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ALGORITHM GAME -->
+
+    <section class="algorithm-game">
+
+        <h1>Algorithm Challenge</h1>
+
+        <p>
+            Arrange the steps correctly
+            for making tea.
+        </p>
+
+        <div class="algorithm-box">
+
+            <input
+            type="text"
+            id="step1"
+            placeholder="Step 1">
+
+            <input
+            type="text"
+            id="step2"
+            placeholder="Step 2">
+
+            <input
+            type="text"
+            id="step3"
+            placeholder="Step 3">
+
+            <input
+            type="text"
+            id="step4"
+            placeholder="Step 4">
+
+            <button onclick="checkAlgorithm()">
+
+                Check Algorithm
+
+            </button>
+
+            <h2 id="algorithmResult"></h2>
+
+        </div>
+
+        <!-- HINT -->
+
+        <div class="lesson-card">
+
+            <h2>Hint</h2>
+
+            <p>
+                Use these steps:
+            </p>
+
+            <ul style="list-style: none; padding-left: 0;">
+
+                <li>Put Tea Bag</li>
+
+                <li>Boil Water</li>
+
+                <li>Add Sugar</li>
+                
+                <li>Pour into Cup</li>
+
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What is Coding?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Giving Instructions
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Playing Games
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Watching Videos
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. What is an Algorithm?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Step-by-step solution
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Computer Virus
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Internet Browser
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

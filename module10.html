@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 10 - Final Assessment</title>
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <link
+    rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+<header id="header">
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <div class="logo">
+                <img src="image/Logo.png" alt="Logo">
+            </div>
+
+            <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        </div>
+
+        <!-- MENU -->
+
+        <ul class="nav-links">
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#exam">
+
+                    Final Exam
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Final Assessment Examination</h1>
+
+        <p>
+            Test your knowledge from all modules
+        </p>
+
+    </section>
+
+    <!-- FINAL EXAM -->
+
+    <section class="final-exam" id="exam">
+
+        <h1>Course Final Quiz</h1>
+
+        <!-- SCORE -->
+
+        <div class="exam-score">
+
+            Score:
+            <span id="finalScore">
+
+                0
+
+            </span>
+
+            / 10
+
+        </div>
+
+        <!-- QUESTION 1 -->
+
+        <div class="exam-box">
+
+            <h2>
+                1. What is a computer?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Food Item
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Water Bottle
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Mobile Cover
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Electronic Machine
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="exam-box">
+
+            <h2>
+                2. Which device is used for typing?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Speaker
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Keyboard
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Printer
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Camera
+            </button>
+
+        </div>
+
+        <!-- QUESTION 3 -->
+
+        <div class="exam-box">
+
+            <h2>
+                3. What is HTML used for?
+            </h2>
+
+            <button onclick="checkAnswer(this,true)">
+                Creating Webpages
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Washing Clothes
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Playing Football
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Editing Videos
+            </button>
+
+        </div>
+
+        <!-- QUESTION 4 -->
+
+        <div class="exam-box">
+
+            <h2>
+                4. CSS is used for?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Cooking Food
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Charging Mobile
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Styling Websites
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Removing Internet
+            </button>
+
+        </div>
+
+        <!-- QUESTION 5 -->
+
+        <div class="exam-box">
+
+            <h2>
+                5. Internet is a?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Chair
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Pencil
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Fan
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Global Network
+            </button>
+
+        </div>
+
+        <!-- QUESTION 6 -->
+
+        <div class="exam-box">
+
+            <h2>
+                6. Scratch is used for?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Cooking
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Visual Coding
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Driving
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Painting Walls
+            </button>
+
+        </div>
+
+        <!-- QUESTION 7 -->
+
+        <div class="exam-box">
+
+            <h2>
+                7. Mouse is an?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Output Device
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Food Device
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Input Device
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Music Device
+            </button>
+
+        </div>
+
+        <!-- QUESTION 8 -->
+
+        <div class="exam-box">
+
+            <h2>
+                8. Which tag creates heading?
+            </h2>
+
+            <button onclick="checkAnswer(this,true)">
+                h1
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                img
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                br
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                hr
+            </button>
+
+        </div>
+
+        <!-- QUESTION 9 -->
+
+        <div class="exam-box">
+
+            <h2>
+                9. Coding helps in?
+            </h2>
+
+            <button onclick="checkAnswer(this,false)">
+                Washing Cars
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Sleeping
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Cleaning Roads
+            </button>
+
+            <button onclick="checkAnswer(this,true)">
+                Building Programs
+            </button>
+
+        </div>
+
+        <!-- QUESTION 10 -->
+
+        <div class="exam-box">
+
+            <h2>
+                10. Safe browsing protects?
+            </h2>
+
+            <button onclick="checkAnswer(this,true)">
+                Personal Data
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Water Bottles
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Chairs
+            </button>
+
+            <button onclick="checkAnswer(this,false)">
+                Tables
+            </button>
+
+        </div>
+
+        <!-- RESULT BUTTON -->
+
+        <button class="result-btn"
+        onclick="showFinalResult()">
+
+            Submit Final Exam
+
+        </button>
+
+        <!-- RESULT -->
+
+        <div class="final-result"
+        id="finalResult">
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+<footer>
+
+    <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+    <p class="footer-bottom">
+        © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+    </p>
+
+</footer>
+
+    <!-- JS -->
+
+<script>
+
+// FINAL EXAM
+
+let examScore = 0;
+
+
+// CHECK ANSWER
+
+function checkAnswer(button,isCorrect){
+
+    const parent =
+    button.parentElement;
+
+    // STOP MULTIPLE CLICKS
+
+    if(
+    parent.classList.contains(
+    "done"
+    )){
+
+        return;
+
+    }
+
+    parent.classList.add(
+    "done"
+    );
+
+    const buttons =
+    parent.querySelectorAll(
+    "button"
+    );
+
+    // CORRECT
+
+    if(isCorrect){
+
+        button.style.background =
+        "#22c55e";
+
+        button.style.color =
+        "white";
+
+        button.innerHTML +=
+        " ✔";
+
+        examScore++;
+
+    }
+
+    // WRONG
+
+    else{
+
+        button.style.background =
+        "#ef4444";
+
+        button.style.color =
+        "white";
+
+        button.innerHTML +=
+        " ✖";
+
+        // SHOW CORRECT ANSWER
+
+        buttons.forEach(btn => {
+
+            if(
+            btn.getAttribute(
+            "onclick"
+            ).includes("true")
+            ){
+
+                btn.style.background =
+                "#22c55e";
+
+                btn.style.color =
+                "white";
+
+            }
+
+        });
+
+    }
+
+    // UPDATE SCORE
+
+    document.getElementById(
+    "finalScore"
+    ).innerHTML = examScore;
+
+}
+
+
+// FINAL RESULT
+
+function showFinalResult(){
+
+    const result =
+    document.getElementById(
+    "finalResult"
+    );
+
+    if(examScore >= 7){
+
+        result.innerHTML = `
+
+        <h1>
+        🎉 Congratulations!
+        </h1>
+
+        <p>
+        You passed the Final Assessment.
+        </p>
+
+        <h2>
+        Final Score:
+        ${examScore}/10
+        </h2>
+
+        `;
+
+    }
+
+    else{
+
+        result.innerHTML = `
+
+        <h1>
+        📚 Keep Practicing
+        </h1>
+
+        <p>
+        Review all modules and try again.
+        </p>
+
+        <h2>
+        Final Score:
+        ${examScore}/10
+        </h2>
+
+        `;
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

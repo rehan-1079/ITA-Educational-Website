@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 7 - Scratch Mini Project</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 7 — Scratch Mini Project</h1>
+
+        <p>
+            A mini Scratch game where players tap the bug to collect points
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <div class="lesson-card">
+
+            <h2>Animation Basics</h2>
+
+            <p>
+                Animations make Scratch projects
+                more interactive and engaging.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>Adding Sounds and Effects</h2>
+
+            <p>
+                Sound effects improve gameplay
+                and create a fun experience.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>Creating Simple Games</h2>
+
+            <p>
+                Students combine movement,
+                sounds, and scoring systems
+                to build their own mini game.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CATCH THE BUG GAME -->
+
+    <section class="bug-game">
+
+        <h1>Catch The Bug Challenge</h1>
+
+        <p>
+            Click the bug as fast as possible
+            and increase your score.
+        </p>
+
+        <!-- SCORE -->
+
+        <div class="bug-score">
+
+            Score:
+            <span id="bugScore">
+
+                0
+
+            </span>
+
+        </div>
+
+        <!-- GAME AREA -->
+
+        <div class="bug-area">
+
+            <div id="bug">
+
+                🐞
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. Why are animations used?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                To make projects interactive
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                To shut down computers
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                To remove programs
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. What improves game experience?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Sound Effects
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Broken Screens
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Viruses
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+    <script>
+
+        let bugScore = 0;
+
+        const bug =
+        document.getElementById("bug");
+
+        const gameArea =
+        document.querySelector(".bug-area");
+
+
+        // MOVE BUG
+
+        function moveBug(){
+
+            const maxX =
+            gameArea.clientWidth - 80;
+
+            const maxY =
+            gameArea.clientHeight - 80;
+
+            const randomX =
+            Math.floor(Math.random() * maxX);
+
+            const randomY =
+            Math.floor(Math.random() * maxY);
+
+            bug.style.left =
+            randomX + "px";
+
+            bug.style.top =
+            randomY + "px";
+
+        }
+
+
+        // CLICK BUG
+
+        bug.onclick = function(){
+
+            bugScore++;
+
+            document.getElementById(
+            "bugScore"
+            ).innerHTML = bugScore;
+
+            moveBug();
+
+        };
+
+
+        // START GAME
+
+        moveBug();
+
+    </script>
+
+</body>
+
+</html>

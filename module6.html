@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 6 - Scratch Visual Coding</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 6 — Scratch Visual Coding</h1>
+
+        <p>
+            Scratch blocks,
+            sprites, events, and visual programming
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <!-- TOPIC 1 -->
+
+        <div class="lesson-card">
+
+            <h2>Introduction to Scratch</h2>
+
+            <p>
+                Scratch is a visual programming language
+                where students create programs using blocks.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 2 -->
+
+        <div class="lesson-card">
+
+            <h2>Blocks and Commands</h2>
+
+            <p>
+                Scratch uses colorful blocks
+                to control actions and events.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 3 -->
+
+        <div class="lesson-card">
+
+            <h2>Sprites and Backgrounds</h2>
+
+            <p>
+                Sprites are characters in Scratch.
+                Backgrounds create the scene or environment.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONAL SCRATCH PLAYGROUND -->
+
+    <section class="scratch-playground">
+
+        <h1>Scratch Coding Playground</h1>
+
+        <p>
+            Control the Scratch character using coding actions.
+        </p>
+
+        <div class="playground-container">
+
+            <!-- PLAYGROUND -->
+
+            <div class="playground">
+
+                <div class="speech-bubble" id="speechBubble">
+
+                    Hello Coder 👋
+
+                </div>
+
+                <div id="scratchCharacter">
+
+                    😺
+
+                </div>
+
+            </div>
+
+            <!-- CONTROLS -->
+
+            <div class="control-panel">
+
+                <h2>Scratch Controls</h2>
+
+                <button onclick="jumpCharacter()">
+
+                    ⬆ Jump
+
+                </button>
+
+                <button onclick="danceCharacter()">
+
+                    Dance
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What is Scratch?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Visual Programming Language
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Web Browser
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Antivirus
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. What is a Sprite?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Character in Scratch
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Keyboard
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Folder
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

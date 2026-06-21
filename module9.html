@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 9 - Introduction to CSS</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 9 — Introduction to CSS</h1>
+
+        <p>
+            Style and design webpages using CSS
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <div class="lesson-card">
+
+            <h2>What is CSS?</h2>
+
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It is used to style webpages.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>Colors & Fonts</h2>
+
+            <p>
+                CSS changes colors, fonts,
+                spacing, and backgrounds.
+            </p>
+
+        </div>
+
+        <div class="lesson-card">
+
+            <h2>Webpage Styling</h2>
+
+            <p>
+                CSS makes websites modern,
+                responsive, and attractive.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CSS PLAYGROUND -->
+
+    <section class="css-playground">
+
+        <h1>CSS Style Playground</h1>
+
+        <p>
+            Change colors and styles interactively.
+        </p>
+
+        <!-- PREVIEW BOX -->
+
+        <div class="style-preview"
+        id="stylePreview">
+
+            Hello Students 🚀
+
+        </div>
+
+        <!-- CONTROLS -->
+
+        <div class="style-controls">
+
+            <button onclick="changeColor('#06b6d4')">
+
+                Cyan
+
+            </button>
+
+            <button onclick="changeColor('#8b5cf6')">
+
+                Purple
+
+            </button>
+
+            <button onclick="changeColor('#ef4444')">
+
+                Red
+
+            </button>
+
+            <button onclick="changeColor('#22c55e')">
+
+                Green
+
+            </button>
+
+        </div>
+
+        <!-- FONT SIZE -->
+
+        <div class="font-controls">
+
+            <button onclick="changeSize('30px')">
+
+                Small
+
+            </button>
+
+            <button onclick="changeSize('50px')">
+
+                Medium
+
+            </button>
+
+            <button onclick="changeSize('70px')">
+
+                Large
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What does CSS stand for?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Cascading Style Sheets
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Creative Style System
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Computer Styling Sheet
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. CSS is used for?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Styling webpages
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Removing websites
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Deleting browsers
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+    <script>
+
+        function changeColor(color){
+
+            document.getElementById(
+            "stylePreview"
+            ).style.background = color;
+
+        }
+
+        function changeSize(size){
+
+            document.getElementById(
+            "stylePreview"
+            ).style.fontSize = size;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

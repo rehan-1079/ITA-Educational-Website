@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Module 3 - Internet Basics</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image/Logo.png" alt="Logo">
+
+                <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="module-hero">
+
+        <h1>Day 3 — Internet Basics</h1>
+
+        <p>
+            Internet,browsers, email, and online safety
+        </p>
+
+    </section>
+
+    <!-- CONTENT -->
+
+    <section class="module-content">
+
+        <!-- TOPIC 1 -->
+
+        <div class="lesson-card">
+
+            <h2>What is the Internet?</h2>
+
+            <p>
+                The Internet is a worldwide network
+                that connects millions of computers
+                and devices together.
+            </p>
+
+            <p>
+                It helps people communicate,
+                learn, search information,
+                and access online services.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 2 -->
+
+        <div class="lesson-card">
+
+            <h2>Web Browsers and Search Engines</h2>
+
+            <p>
+                A web browser is software used
+                to open websites.
+            </p>
+
+            <ul>
+
+                <li>Google Chrome</li>
+
+                <li>Microsoft Edge</li>
+
+                <li>Mozilla Firefox</li>
+
+            </ul>
+
+            <p>
+                Search engines help users
+                find information online.
+            </p>
+
+        </div>
+
+        <!-- TOPIC 3 -->
+
+        <div class="lesson-card">
+
+            <h2>Email Introduction</h2>
+
+            <p>
+                Email allows people to send
+                messages and files online.
+            </p>
+
+            <p>
+                Popular email services include
+                Gmail and Outlook.
+            </p>
+
+        </div>
+
+        <!-- CYBER SAFETY -->
+
+        <div class="activity-card">
+
+            <h2>Cyber Safety</h2>
+
+            <p>
+                Cyber safety means staying safe while using the internet, computers, and mobile phones.
+                It teaches children how to protect their personal information and avoid dangerous people or websites online.
+            </p>
+
+            <hr>
+
+            <p>
+                Click the SAFE internet practices below.
+            </p>
+
+            <div class="safety-grid">
+
+                <div
+                class="safe-card"
+                onclick="safePractice(this,true)">
+
+                    Use Strong Passwords
+
+                </div>
+
+                <div
+                class="safe-card"
+                onclick="safePractice(this,false)">
+
+                    Share Passwords Publicly
+
+                </div>
+
+                <div
+                class="safe-card"
+                onclick="safePractice(this,true)">
+
+                    Visit Trusted Websites
+
+                </div>
+
+                <div
+                class="safe-card"
+                onclick="safePractice(this,false)">
+
+                    Click Unknown Links
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INTERNET CHALLENGE -->
+
+    <section class="internet-game">
+
+        <h1>Internet Safety Challenge</h1>
+
+        <p>
+            Read each situation and decide whether it is SAFE or UNSAFE.
+        </p>
+
+        <!-- SCENARIO 1 -->
+
+        <div class="challenge-card">
+
+            <h2>
+                A stranger sends you a suspicious link online.
+            </h2>
+
+            <div class="challenge-buttons">
+
+                <button
+                onclick="internetChallenge(this,false)">
+
+                    SAFE
+
+                </button>
+
+                <button
+                onclick="internetChallenge(this,true)">
+
+                    UNSAFE
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SCENARIO 2 -->
+
+        <div class="challenge-card">
+
+            <h2>
+                You use a strong password for your email account.
+            </h2>
+
+            <div class="challenge-buttons">
+
+                <button
+                onclick="internetChallenge(this,true)">
+
+                    SAFE
+
+                </button>
+
+                <button
+                onclick="internetChallenge(this,false)">
+
+                    UNSAFE
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- SCENARIO 3 -->
+
+        <div class="challenge-card">
+
+            <h2>
+                You share your personal information publicly online.
+            </h2>
+
+            <div class="challenge-buttons">
+
+                <button
+                onclick="internetChallenge(this,false)">
+
+                    SAFE
+
+                </button>
+
+                <button
+                onclick="internetChallenge(this,true)">
+
+                    UNSAFE
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <h1>Module Quiz</h1>
+
+        <!-- QUESTION 1 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                1. What is the Internet?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Global Network
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                A Computer Game
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                A Keyboard
+
+            </button>
+
+        </div>
+
+        <!-- QUESTION 2 -->
+
+        <div class="quiz-box">
+
+            <h2>
+                2. Which is a Web Browser?
+            </h2>
+
+            <button
+            onclick="correctAnswer(this)"
+            data-correct="true">
+
+                Google Chrome
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Calculator
+
+            </button>
+
+            <button onclick="wrongAnswer(this)">
+
+                Paint
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Idara-e-Taleem-o-Aagahi (ITA)</h2>
+
+        <p class="footer-bottom">
+            © www.itacec.org ITA. Designed and Developed by IT Department Idara-e-Taleem-o-Aagahi
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
